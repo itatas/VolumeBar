@@ -14,7 +14,11 @@ macOSにある、Audio MIDI設定の各種デバイスの音量および周波�
 - Apple Silicon / Intel 対応（ユニバーサル）
 
 ## 使い方
- 
+
+### 起動と終了
+- 起動：アプリケーションを開きます。
+- 終了：メニューバーのスピーカーアイコン（OS標準のスピーカーアイコンではないもの）をクリックしOptionキーを押します。「VolumeBarを終了」を選択します。
+
 ### 基本操作
 - メニューバーのスピーカーアイコンをクリックすると、出力デバイスの一覧と音量スライダーが開きます。
 - デバイス名をクリックすると、デフォルト出力が切り替わります。
@@ -44,3 +48,8 @@ macOSにある、Audio MIDI設定の各種デバイスの音量および周波�
 
 - 無料でお使いいただけます。再配布はご遠慮ください。
 - 使用によって生じたいかなる損害についても、責任を負いかねます。
+
+## Third-Party Licenses
+
+VolumeBar は [Sparkle](https://sparkle-project.org)（MIT License）を使用しています。
+ライセンス全文は [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) を参照してください。
