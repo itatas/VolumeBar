@@ -1,5 +1,10 @@
 # Volume Bar for macOS
 
+<p align="center">
+  <img alt="Version" src="https://img.shields.io/badge/version-v.1.0.36-blue">
+  <img alt="macOS 13+" src="https://img.shields.io/badge/macOS-12%2B-000000?logo=apple&logoColor=white">
+</p>
+
 macOSにある、Audio MIDI設定の各種デバイスの音量および周波数調節をメニューバーからできるようにしたものです。アプリが個別にオーディをの出力先を指定できるケースや、Loopbackなどのオーディオ出力のルーティングを利用しているケースでの利用を想定しています。
 
 <div style="text-align: center;">
